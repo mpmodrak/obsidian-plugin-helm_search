@@ -1,0 +1,14 @@
+{
+  "name": "obsidian-helm",
+  "version": "0.6.0",
+  "description": "One omni search box for Obsidian, with Alfred-style customization.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "build": "./build.sh",
+    "test": "npm run build && node harness/run.js && node harness/run03.js && node harness/run031.js && node harness/run04.js && node harness/run05.js && node harness/run06.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.48.0"
+  }
+}

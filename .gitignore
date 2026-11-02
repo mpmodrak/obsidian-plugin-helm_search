@@ -1,0 +1,7 @@
+node_modules/
+harness/out.json
+.DS_Store
+*.tgz
+*.zip
+node_modules/
+main.js

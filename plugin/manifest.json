@@ -1,0 +1,10 @@
+{
+  "id": "helm",
+  "name": "Helm",
+  "version": "0.6.0",
+  "minAppVersion": "1.5.0",
+  "description": "One omni search box for your vault, with Alfred-style customization: your own keywords, web searches, snippets, actions, hotkeys and themes.",
+  "author": "MoDrak",
+  "authorUrl": "https://github.com/mpmodrak",
+  "isDesktopOnly": true
+}
